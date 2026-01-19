@@ -15,6 +15,8 @@
 1. [Генерация идей](https://github.com/CactusYura/project/wiki/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B8%D0%B4%D0%B5%D0%B9) - описание трёх проработанных идей проектов.
 2. [Оценка идей](https://github.com/CactusYura/project/wiki/%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0-%D0%B8%D0%B4%D0%B5%D0%B9) - результаты экспертной оценки и обоснование выбора идеи.
 3. [Модель жизненного цикла](https://github.com/CactusYura/project/wiki/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C-%D0%B6%D0%B8%D0%B7%D0%BD%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE-%D1%86%D0%B8%D0%BA%D0%BB%D0%B0) - выбор и обоснование модели жизненного цикла для проекта.
+4. [Команда](https://github.com/CactusYura/project/wiki/4.-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0) - состав участников, роли и ответственность.
+5. [Разработка](https://github.com/CactusYura/project/wiki/5.-%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0) - описание процесса разработки.
 
 ### Состав экспертной группы
 
